@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Wonderment Adedayo!
 
-Software Developer | Data Scientist | Python Developer
+Software Developer | Python Developer
 
 Curiousity birth most of my projects.
 
@@ -10,22 +10,20 @@ Curiousity birth most of my projects.
 - **Languages:** Python, PostgreSQL, MySQL, HTML, CSS, JavaScript
 - **Libraries:** pandas, numpy, matplotlib, seaborn, scikit-learn, random, statsmodels, tkinter
 - **Tools:** Excel, Git, VS Code, PyCharm
-- **Frameworks:** Django REST, REST-API
+- **Frameworks:** Django REST, REST-API, Node.js
 
 ---
 
 ### 🚀 Featured Projects
 - 🧩 [Home Work Manager](https://github.com/Wonderment16/EduFlow) — App that helps students track assignments  
-- 🎮 [Tic Tac Toe with Match Tracking](#) — Python mini-game
 - 📱 [Scientific-Calculator](https://github.com/Wonderment16/ScientificCalculator) 
 
 ---
 
 ### 🌱 Currently Learning
-- Node.js
-- Streamlit dashboards  
+- TypeScript
+- Mobile App Development
 - Advanced SQL analytics
-- Typescript
 
 ---
 
