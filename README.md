@@ -37,7 +37,8 @@ Curiosity births most of my projects.
 ### 🚀 Featured Projects
 
 - 🧩 **[Home Work Manager (EduFlow)](https://github.com/Wonderment16/EduFlow)** — App that helps students track assignments
-- 📱 **[Scientific Calculator](https://github.com/Wonderment16/ScientificCalculator)**
+- 📱 **[Scientific Calculator](https://github.com/Wonderment16/ScientificCalculator)** - A calculator (like the name implies)
+- 🧭 **[A Navigation Platform](https://github.com/Wonderment16/Redee-Merp)** - A navigation platform tailored to the Redemption City (RCCG)
 
 ---
 
